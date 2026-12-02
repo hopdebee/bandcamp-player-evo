@@ -141,7 +141,7 @@ From the repo folder:
 
 ``uvx --from . bandcamp-player-evo ambient drone``
 
-From another machine:
+From another machine (requires git cli)
 
 ``uvx --from git+https://github.com/hopdebee/bandcamp-player-evo.git bandcamp-player-evo ambient drone``
 

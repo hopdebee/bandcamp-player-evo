@@ -143,7 +143,7 @@ From the repo folder:
 
 From another machine (requires git cli)
 
-``uvx --from git+https://github.com/hopdebee/bandcamp-player-evo.git bandcamp-player-evo ambient drone``
+``uvx --from git+https://github.com/hopdebee/bandcamp-player-evo.git bandcamp-player-evo ambient field-recordings``
 
 This requires `uv` and `mpv` to be installed on the target machine.
 
